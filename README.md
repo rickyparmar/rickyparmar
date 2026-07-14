@@ -114,12 +114,6 @@ Python • Airflow • Docker • PostgreSQL
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rickyparmar&theme=github_dark" />
 </p>
 
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=rickyparmar&theme=github-dark"/>
-
 ---
 
 ## 📫 Connect With Me
