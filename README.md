@@ -58,35 +58,41 @@ Python • Airflow • Docker • PostgreSQL
 ## 💻 Tech Stack
 
 ### Languages
-
-Python • Java • JavaScript • TypeScript • SQL • C • C++
-
-### AI / ML
-
-LangChain • LangGraph • RAG • HuggingFace • Pandas • NumPy • Matplotlib
-
-### Backend
-
-FastAPI • Node.js • Express
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,c,mysql" />
+</p>
 
 ### Frontend
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css" />
+</p>
 
-React • Next.js • HTML • CSS
+### Backend
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+</p>
 
 ### Database
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase" />
+</p>
 
-MongoDB • PostgreSQL • Supabase
+### DevOps & Cloud
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux" />
+</p>
 
-### DevOps
-
-Docker • Git • GitHub • Linux • AWS
-
-### Data Analytics
-
-Power BI • Tableau • Jupyter Notebook
-
----
-
+### AI / ML
+- LangChain
+- LangGraph
+- RAG
+- HuggingFace
+- Pandas
+- NumPy
+- Matplotlib
+- Power BI
+- Tableau
+  
 ## 🌱 Currently Learning
 
 - Apache Spark
@@ -94,6 +100,25 @@ Power BI • Tableau • Jupyter Notebook
 - dbt
 - Advanced Data Engineering
 - Kubernetes
+  
+---
+
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rickyparmar&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rickyparmar&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rickyparmar&theme=github_dark" />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=rickyparmar&theme=github-dark"/>
 
 ---
 
