@@ -118,7 +118,8 @@ Python • Airflow • Docker • PostgreSQL
 
 ## 📫 Connect With Me
 
-📧 ricky.parmar@somaiya.edu
+📧 Mail ID
+ricky.parmar@somaiya.edu
 
 💼 LinkedIn
 https://www.linkedin.com/in/ricky-parmar/
